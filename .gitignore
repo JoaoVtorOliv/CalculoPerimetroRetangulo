@@ -1,0 +1,11 @@
+# Pastas do Visual Studio
+.vs/
+
+# Pastas de build
+bin/
+obj/
+
+# Arquivos de usuário
+*.user
+*.suo
+*.vscode/
